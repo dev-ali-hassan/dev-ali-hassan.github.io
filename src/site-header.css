@@ -1,0 +1,43 @@
+/* One 91% ivory surface across every scene, with a fine separator and a soft
+   fade below the header. Scenery never determines navigation contrast. */
+.hero-redesign header.site-header-editorial[data-navigation]{height:104px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:32px;padding:0 clamp(28px,5.5vw,112px);background:#F7F3EEE8;border:0;box-shadow:0 1px 0 #4E403C18;backdrop-filter:none;isolation:isolate;z-index:40}
+.hero-redesign header.site-header-editorial[data-navigation]:before{content:'';position:absolute;inset:100% 0 -28px;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#F7F3EEB3,transparent)}
+.hero-redesign .site-header-editorial[data-navigation] a,.hero-redesign .site-header-editorial[data-navigation] button{color:#4E403C;opacity:1}
+.hero-redesign .site-header-editorial[data-navigation] .wordmark{justify-self:start;font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(38px,2.5vw,46px);font-weight:500;letter-spacing:.14em;line-height:1;text-align:center;white-space:nowrap}
+.hero-redesign .site-header-editorial[data-navigation] .wordmark:before{content:none}
+.hero-redesign .site-header-editorial[data-navigation] .wordmark span{display:block;font-family:Manrope,Arial,sans-serif;font-size:8px;font-weight:500;line-height:1.4;letter-spacing:.19em;margin:7px 0 0}
+.hero-redesign .site-header-editorial[data-navigation] .desktop-navigation{position:static;left:auto;transform:none;display:flex;align-items:center;justify-content:center;gap:clamp(28px,3vw,48px);margin:0}
+.hero-redesign .site-header-editorial[data-navigation] .nav-link{position:relative;display:inline-flex;align-items:center;min-height:44px;font-family:Manrope,Arial,sans-serif;font-size:15px;font-weight:600;line-height:1.4;letter-spacing:.035em;padding:6px 0;text-decoration:none}
+.hero-redesign .site-header-editorial[data-navigation] .nav-link:after{content:'';position:absolute;left:0;right:0;bottom:4px;height:1px;width:auto;background:#C9A46A;transform:scaleX(0);transform-origin:left;transition:transform 200ms var(--ease-out)}
+.hero-redesign .site-header-editorial[data-navigation] .nav-link[aria-current="location"]:after,.hero-redesign .site-header-editorial[data-navigation] .nav-link:focus-visible:after{transform:scaleX(1)}
+.hero-redesign .site-header-editorial[data-navigation] .nav-link:focus-visible:after{transition:none}
+.hero-redesign .site-header-editorial[data-navigation] .header-discover{justify-self:end;min-width:128px;justify-content:space-between;gap:28px;border:0}
+.hero-redesign .site-header-editorial[data-navigation] .header-discover span{font-size:18px;font-weight:500}
+.site-header-editorial .menu-toggle{display:none}
+@media(hover:hover) and (pointer:fine){.hero-redesign .site-header-editorial[data-navigation] .nav-link:hover:after{transform:scaleX(1)}}
+@media(max-width:1500px){.hero-redesign header.site-header-editorial[data-navigation]{height:88px;gap:28px}.hero-redesign .site-header-editorial[data-navigation] .nav-link{font-size:14px}.hero-redesign .site-header-editorial[data-navigation] .header-discover{min-width:112px}}
+@media(max-width:900px) and (min-width:701px){.hero-redesign header.site-header-editorial[data-navigation]{padding:0 26px;gap:20px}.hero-redesign .site-header-editorial[data-navigation] .desktop-navigation{gap:24px}.hero-redesign .site-header-editorial[data-navigation] .wordmark{font-size:34px}}
+@media(max-width:700px){
+  .hero-redesign header.site-header-editorial[data-navigation]{height:76px;padding:0 20px;grid-template-columns:minmax(0,1fr) auto auto;gap:14px}
+  .hero-redesign header.site-header-editorial[data-navigation]:before{bottom:-22px}
+  .hero-redesign .site-header-editorial[data-navigation] .wordmark{font-size:30px;letter-spacing:.14em}
+  .hero-redesign .site-header-editorial[data-navigation] .wordmark span{font-size:6px;margin-top:6px;letter-spacing:.18em}
+  .hero-redesign .site-header-editorial[data-navigation] .desktop-navigation{display:none}
+  .hero-redesign .site-header-editorial[data-navigation] .header-discover{min-width:0;font-size:11px;gap:9px}
+  .hero-redesign .site-header-editorial[data-navigation] .header-discover span{font-size:15px}
+  .hero-redesign .site-header-editorial[data-navigation] .menu-toggle{display:inline-flex;align-items:center;justify-content:flex-end;gap:8px;min-width:64px;min-height:44px;padding:0;border:0;background:none;font-size:10px;font-weight:600;letter-spacing:.06em;pointer-events:auto}
+  .menu-toggle svg{width:20px;height:16px}
+}
+@media(max-width:360px){.hero-redesign header.site-header-editorial[data-navigation]{height:72px;padding:0 16px;gap:10px}.hero-redesign .site-header-editorial[data-navigation] .wordmark{font-size:27px}.hero-redesign .site-header-editorial[data-navigation] .menu-toggle{min-width:40px}.menu-toggle>span{display:none}}
+.site-header-editorial .mobile-navigation{position:fixed;inset:0 0 auto auto;width:min(100vw,460px);max-width:100vw;max-height:100svh;margin:0;padding:28px 28px 36px;border:0;background:#F7F3EEFA;color:#4E403C;overflow-y:auto;pointer-events:auto}
+.site-header-editorial .mobile-navigation::backdrop{background:#4E403C24}
+.mobile-navigation-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-bottom:32px}
+.mobile-navigation-heading>p{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;font-weight:500;letter-spacing:.14em;line-height:1.1}
+.mobile-navigation-heading>p>span{display:block;font-family:Manrope,Arial,sans-serif;font-size:7px;font-weight:500;letter-spacing:.14em;margin-top:6px}
+.site-header-editorial .menu-close{display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:0;background:none;border:0;font-size:12px;font-weight:600}
+.menu-close>span{font-size:27px;font-weight:400}
+.hero-redesign .site-header-editorial[data-navigation] .mobile-navigation nav{position:static;display:flex;flex-direction:column;align-items:flex-start;gap:18px;transform:none;margin:0}
+.hero-redesign .site-header-editorial[data-navigation] .mobile-navigation .nav-link{display:inline-flex;font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;font-weight:500;line-height:1.25;letter-spacing:0}
+.hero-redesign .site-header-editorial[data-navigation] .mobile-navigation .mobile-discover{font-family:Manrope,Arial,sans-serif;font-size:13px;font-weight:600;letter-spacing:.04em;gap:22px;margin-top:12px}
+.reduced-motion .site-header-editorial .nav-link:after{transition:none!important}
+@media(prefers-reduced-motion:reduce){.hero-redesign .site-header-editorial[data-navigation] .nav-link:after{transition:none}}

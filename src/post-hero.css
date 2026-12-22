@@ -1,0 +1,191 @@
+/* A quiet editorial frame around the continuous post-hero environment. */
+.hero-redesign:not([data-stage='0']){--hero-bar:44px;--garden-inset:max(9%,calc((100% - 1160px)/2))}
+.hero-redesign[data-garden-active='true']:not(.reduced-motion){--hero-bar:44px}
+.hero-redesign:not([data-stage='0']) header.site-header-editorial[data-navigation]{height:66px;background:linear-gradient(180deg,#F7F3EEB8,#F7F3EE70);border-bottom:.5px solid #4E403C19;box-shadow:none}
+.hero-redesign:not([data-stage='0']) header.site-header-editorial[data-navigation]:before{bottom:-10px;background:linear-gradient(#F7F3EE35,transparent)}
+.hero-redesign:not([data-stage='0']) .site-header-editorial[data-navigation] .wordmark{font-size:36px}
+.hero-redesign:not([data-stage='0']) .site-header-editorial[data-navigation] .wordmark span{font-size:7px;margin-top:5px}
+.hero-redesign:not([data-stage='0']) .site-header-editorial[data-navigation] .nav-link{font-size:13px}
+.hero-redesign:not([data-stage='0']) .cinema-controls{left:0;right:0;bottom:0;height:var(--hero-bar);padding:0 6%;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:16px;border-top:.5px solid #4E403C20;background:linear-gradient(#F7F3EE70,#F7F3EEB0);backdrop-filter:none}
+.hero-redesign[data-garden-active='true'] .cinema-controls{height:44px}
+.hero-redesign:not([data-stage='0']) .chapter-readout{min-width:0;gap:12px}
+.hero-redesign:not([data-stage='0']) .chapter-index{font-size:23px;min-width:28px;padding:0;border:0}
+.hero-redesign:not([data-stage='0']) .chapter-name{font-size:11px;letter-spacing:.025em}
+.hero-redesign:not([data-stage='0']) .gesture-hint{font-size:7px;letter-spacing:.13em;gap:16px}
+.hero-redesign:not([data-stage='0']) .stage-buttons{justify-self:end;gap:7px;align-items:center}
+.hero-redesign:not([data-stage='0']) .stage-buttons button{position:relative;border:0;border-radius:0;background:transparent;min-width:44px;width:44px;height:44px;min-height:44px;padding:0;font-size:19px;color:#4E403C}
+.hero-redesign:not([data-stage='0']) .stage-buttons button:after{content:'';position:absolute;right:6px;top:6px;width:32px;height:32px;border:.5px solid #8B715240;border-radius:50%;pointer-events:none}
+.hero-redesign:not([data-stage='0']) .stage-buttons .next-stage{width:auto;min-width:180px;gap:18px;padding:0 16px 0 4px;justify-content:space-between}
+.hero-redesign:not([data-stage='0']) .next-stage>span{font-size:11px;min-width:0;max-width:none;padding:0;border:0;text-align:left}
+@media(hover:hover) and (pointer:fine){.hero-redesign:not([data-stage='0']) .stage-buttons button:not(:disabled):hover{background:transparent;color:#8B7152}.hero-redesign:not([data-stage='0']) .stage-buttons button:not(:disabled):hover:after{background:#E8D6D329;border-color:#A7804F88}}
+/* Shared optical alignment: one composed frame, localized feathered reading light. */
+.hero-redesign .garden-journey .ingredient-heading{left:var(--garden-inset,9%);top:16%;max-width:38%}
+.hero-redesign .garden-journey .ingredient-heading h2{font-size:clamp(27px,2.3vw,37px);line-height:1.05}
+.garden-journey .ingredient-heading:before{inset:-14px -20px -16px -24px;background:radial-gradient(ellipse,#F7F3EEA3 10%,#F7F3EE59 45%,transparent 73%)}
+.hero-redesign .garden-note .garden-copy{left:var(--garden-inset,9%);width:32%;max-width:400px;bottom:28%}
+.garden-copy:before,.composition-copy:before{inset:-12px -20px -14px -24px;background:linear-gradient(90deg,#F7F3EEB3,#F7F3EE80 58%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 78%,transparent),linear-gradient(transparent,#000 12%,#000 88%,transparent);mask-composite:intersect}
+.hero-redesign .garden-copy,.hero-redesign .ingredient-heading,.hero-redesign .composition-copy{text-shadow:0 1px 6px #F7F3EEC2}
+.hero-redesign .garden-copy h3{font-size:clamp(76px,7vw,116px);color:#3F332F;margin:16px 0 20px}
+.hero-redesign .garden-copy p{font-size:clamp(25px,2.05vw,35px);color:#4E403C}
+.garden-copy .note-detail{display:block;font-size:clamp(12px,.85vw,14px);line-height:1.8;font-weight:600;color:#3F332F;margin-top:16px}
+.garden-copy .note-number{font-size:11px;font-weight:600;color:#3F332F}
+.garden-note-labels li{font-size:11px;font-weight:600;color:#3F332F}
+.garden-note-labels{margin-top:22px;gap:10px 20px}
+.hero-redesign .garden-note .garden-grounding{right:calc(var(--garden-inset,9%) + 1%);width:min(36.1vw,533px);bottom:calc(var(--hero-bar) + 8svh);aspect-ratio:3/2;height:auto;max-height:none}
+.hero-redesign .note-rose .garden-grounding{width:min(37.7vw,558px);bottom:calc(var(--hero-bar) + 7svh)}
+.hero-redesign .note-sandalwood .garden-grounding{right:calc(var(--garden-inset,9%) + 1%);width:min(29.5vw,443px);bottom:calc(var(--hero-bar) + 6svh)}
+.note-rose .garden-contact{left:8%;right:5%;bottom:2.5%;height:4%}
+.hero-redesign .composition-copy{left:var(--garden-inset,9%);width:33%;max-width:420px}
+.hero-redesign .composition-copy>p:last-child{font-size:clamp(13px,.85vw,15px);font-weight:500;color:#4E403C}
+.hero-redesign .composition-product{left:66%;height:min(53svh,570px)}
+.composition-highlight{position:absolute;inset:0;pointer-events:none;mask:url('/assets/bloom-photo.webp') center/contain no-repeat;overflow:hidden}
+.composition-highlight>i{position:absolute;inset:-15% -70%;background:linear-gradient(110deg,transparent 43%,#FFF7E0A6 49%,#FFF7E038 52%,transparent 58%);opacity:0}
+.essence-focus{opacity:0;visibility:hidden;pointer-events:none}
+.hero-redesign:not([data-stage='0']) .extended-panorama>.sanctuary{height:auto;object-fit:contain;object-position:right top}
+.hero-redesign:not([data-stage='0']) .collection{background:linear-gradient(#F7F3EEAC,#F7F3EEC9),url('/assets/sanctuary.webp') center/cover}
+.hero-redesign:not([data-stage='0']) .collection-bottle{height:min(58svh,560px)}
+.hero-redesign:not([data-stage='0']) .collection-title h2{font-size:clamp(60px,5vw,84px)}
+@media(max-width:1500px){.hero-redesign:not([data-stage='0']) .site-header-editorial[data-navigation] .wordmark{font-size:32px}}
+@media(max-width:1050px) and (min-width:601px){.hero-redesign:not([data-stage='0']) .cinema-controls{grid-template-columns:1fr auto}.hero-redesign:not([data-stage='0']) .gesture-hint{display:none}.hero-redesign .garden-note .garden-copy{left:7%;width:36%}.hero-redesign .garden-note .garden-grounding{right:6%;width:41vw}.hero-redesign .note-sandalwood .garden-grounding{width:35.3vw}.hero-redesign .garden-copy h3{font-size:76px}.hero-redesign .note-sandalwood .garden-copy h3{font-size:52px}}
+@media(max-width:700px){
+  .hero-redesign:not([data-stage='0']){--hero-bar:44px}
+  .hero-redesign:not([data-stage='0']) header.site-header-editorial[data-navigation]{height:56px;padding:0 20px;gap:12px}
+  .hero-redesign:not([data-stage='0']) header.site-header-editorial[data-navigation]:before{bottom:-12px}
+  .hero-redesign:not([data-stage='0']) .site-header-editorial[data-navigation] .wordmark{font-size:25px;letter-spacing:.13em}
+  .hero-redesign:not([data-stage='0']) .site-header-editorial[data-navigation] .wordmark span{font-size:5px;margin-top:4px}
+  .hero-redesign:not([data-stage='0']) .site-header-editorial[data-navigation] .nav-link{font-size:10px}
+  .hero-redesign:not([data-stage='0']) .site-header-editorial[data-navigation] .mobile-navigation .nav-link{font-size:34px}
+  .hero-redesign:not([data-stage='0']) .cinema-controls{grid-template-columns:minmax(0,1fr) auto;gap:7px;padding:0 5%}
+  .hero-redesign:not([data-stage='0']) .chapter-readout{gap:7px}.hero-redesign:not([data-stage='0']) .chapter-index{font-size:20px;min-width:24px}
+  .hero-redesign:not([data-stage='0']) .chapter-name{font-size:10px;max-width:83px;line-height:1.3}.hero-redesign:not([data-stage='0']) .gesture-hint{display:none}
+  .hero-redesign:not([data-stage='0']) .stage-buttons{gap:0}.hero-redesign:not([data-stage='0']) .stage-buttons .next-stage{min-width:146px;gap:9px;padding-right:16px}
+  .hero-redesign:not([data-stage='0']) .next-stage>span{font-size:10px;max-width:99px}
+}
+@media(max-width:600px){
+  .hero-redesign .garden-journey .ingredient-heading{left:8%;top:12.5%;width:84%;max-width:84%}
+  .hero-redesign .garden-journey .ingredient-heading h2{font-size:27px}
+  .hero-redesign .garden-note .garden-copy{left:8%;top:27%;bottom:auto;width:84%;max-width:none}
+  .garden-copy:before{inset:-12px -18px -16px -34px}
+  .hero-redesign .garden-copy h3{font-size:59px;margin:12px 0 14px}.hero-redesign .garden-copy p{font-size:25px}
+  .hero-redesign .note-sandalwood .garden-copy h3{font-size:49px}.garden-copy .note-detail{font-size:12px;margin-top:12px}.garden-note-labels{margin-top:16px}
+  .hero-redesign .garden-note .garden-grounding{right:7%;width:74%;bottom:calc(var(--hero-bar) + 6svh)}
+  .hero-redesign .note-rose .garden-grounding{right:5%;width:78%;bottom:calc(var(--hero-bar) + 6svh)}
+  .hero-redesign .note-sandalwood .garden-grounding{right:8%;width:69%;bottom:calc(var(--hero-bar) + 6svh)}
+  .hero-redesign .composition-copy{left:8%;top:17%;bottom:auto;width:84%;max-width:none}
+  .hero-redesign .composition-copy>p:last-child{font-size:12px}
+  .hero-redesign .composition-product{left:67%;height:37svh;bottom:calc(var(--hero-bar) + 4svh)}
+  .hero-redesign:not([data-stage='0']) .collection-title h2{font-size:58px}.hero-redesign:not([data-stage='0']) .collection-bottle{height:39svh;max-height:390px}
+}
+@media(max-width:600px) and (max-height:730px){.hero-redesign .garden-note .garden-copy{top:26%}.hero-redesign .garden-copy h3{font-size:47px;margin:8px 0}.hero-redesign .garden-copy p{font-size:22px}.garden-note-labels{margin-top:11px}.hero-redesign .garden-note .garden-grounding{width:min(78%,42svh);bottom:calc(var(--hero-bar) + 1svh)}.hero-redesign .composition-copy h2{font-size:45px}.hero-redesign .composition-product{height:31svh}}
+.hero-redesign.reduced-motion .garden-note .garden-copy,.hero-redesign.reduced-motion .garden-note .garden-grounding,.hero-redesign.reduced-motion .composition-copy{inset:auto;width:100%;max-width:none}
+.hero-redesign.reduced-motion .composition-product{inset:auto;height:470px}
+.reduced-motion .composition-highlight,.reduced-motion .essence-focus{display:none}
+@media(max-width:600px){.hero-redesign.reduced-motion .composition-product{height:360px}}
+
+/* Collection-only optical refinement: retain the three-column editorial frame. */
+.hero-redesign .collection{color:#3F332F}
+.hero-redesign .collection:before{display:block;background:linear-gradient(90deg,#4E403C0D,transparent 38%,#4E403C0D);pointer-events:none}
+.collection .collection-title h2,.collection .product-details h3{color:#352A27}
+.collection .collection-title>p,.collection .product-mood{color:#4E403C}
+.collection .eyebrow,.collection .micro{color:#51433F;font-weight:600}
+.collection .fragrance-option{display:grid;grid-template-columns:18px 30px minmax(0,1fr) 16px;align-items:center;column-gap:12px;padding:14px 10px 14px 0;opacity:1;border-bottom-color:#4E403C2E;color:#4E403C}
+.collection .fragrance-option .mini-bottle{justify-self:center;height:75px;margin:0}
+.collection .fragrance-option>span:not(.option-number):not(.option-arrow){color:#51433F}
+.collection .fragrance-option small{font-size:9.5px;font-weight:500;color:#5D4D43;letter-spacing:.065em;line-height:1.6}
+.collection .option-number{font-size:10px;font-weight:500;color:#665145}
+.collection .fragrance-option.selected{background:linear-gradient(90deg,#E8D6D354,#F7F3EE12 85%);border-bottom-color:#A7804F99}
+.collection .fragrance-option.selected>span:not(.option-number):not(.option-arrow){font-weight:500;color:#352A27}
+.collection .fragrance-option.selected .option-number{font-weight:700;color:#8B7152}
+.collection .fragrance-option.selected:before{width:5px;height:5px;background:#A7804F;left:-12px}
+.collection .fragrance-option.selected .option-arrow{color:#8B7152}
+.collection .fragrance-option:focus-visible{outline:1px solid #A7804F;outline-offset:4px}
+.collection .collection-bottle:after{content:'';position:absolute;left:-30%;right:-30%;bottom:-9px;height:19px;z-index:-1;pointer-events:none;background:radial-gradient(ellipse,#5E483D4D, #5E483D17 42%,transparent 73%);filter:blur(3px)}
+.collection .product-ground{height:0;background:none}
+.collection .product-details{padding-left:6%;max-width:445px}
+.collection .product-details h3{font-weight:500;margin:8px 0 10px}
+.collection .product-mood{line-height:1.25;margin:0}
+.collection .product-description{font-size:13.5px;font-weight:500;line-height:1.8;color:#4E403C;margin:14px 0 18px;max-width:34ch}
+.collection .note-pyramid{margin:0 0 20px}
+.collection .note-pyramid>div{grid-template-columns:60px minmax(0,1fr);gap:10px;padding:10px 0;border-bottom-color:#4E403C26}
+.collection .note-pyramid dt{font-size:9.5px;font-weight:700;letter-spacing:.12em;color:#51433F}
+.collection .note-pyramid dd{font-size:13px;font-weight:500;line-height:1.65;color:#3F332F}
+.collection .price-line{align-items:baseline;gap:18px;margin:0 0 18px}
+.collection .price-line>span:first-child{font-size:46px;font-weight:500;line-height:1;color:#352A27;font-variant-numeric:lining-nums}
+.collection .price-line>span:last-child{font-size:9px;font-weight:500;color:#665145;max-width:150px;text-align:right;line-height:1.7}
+.collection .bottle-caption,.collection .demo-note{font-weight:500;color:#5D4D43}
+.hero-redesign[data-stage='10'] .site-header-editorial[data-navigation] .nav-link{color:#3F332F}
+.hero-redesign[data-stage='10'] .site-header-editorial[data-navigation] .desktop-navigation .nav-link,.hero-redesign[data-stage='10'] .site-header-editorial[data-navigation] .header-discover{font-size:14px}
+.hero-redesign[data-stage='10'] .site-header-editorial[data-navigation] .nav-link[aria-current='location']{font-weight:700;color:#352A27}
+.hero-redesign[data-stage='10'] .site-header-editorial[data-navigation] .nav-link:after{height:2px;background:#A7804F}
+.hero-redesign[data-stage='10'] .site-header-editorial[data-navigation] .wordmark span{font-weight:600}
+@media(min-width:1600px){.collection .fragrance-option .mini-bottle{height:92px}.collection .product-description{font-size:14px}.collection .note-pyramid dd{font-size:14px}.collection .price-line>span:first-child{font-size:50px}}
+@media(max-width:1050px) and (min-width:601px){.collection .fragrance-option{grid-template-columns:18px minmax(0,1fr) 14px;column-gap:9px}.collection .product-details{padding-left:6%}.collection .note-pyramid>div{grid-template-columns:51px minmax(0,1fr);gap:7px}.collection .note-pyramid dd{font-size:12px}}
+@media(max-width:700px){.hero-redesign[data-stage='10'] .site-header-editorial[data-navigation] .header-discover{font-size:11px}}
+@media(max-width:600px){
+  .collection .fragrance-option{display:flex;flex:1;min-width:0;justify-content:center;gap:7px;padding:14px 2px;border-bottom-width:2px}
+  .collection .fragrance-option.selected{border-bottom-color:#A7804F}
+  .collection .fragrance-option>span:not(.option-number):not(.option-arrow){font-size:27px}
+  .collection .option-number{font-size:9px}
+  .collection .product-details{padding-left:0;max-width:none}
+  .collection .product-description{font-size:13px;max-width:38ch}
+  .collection .note-pyramid dt{font-size:10px}.collection .note-pyramid dd{font-size:13px}
+  .collection .price-line>span:first-child{font-size:44px}
+}
+
+/* Fit the desktop collection to its viewport, rather than stacking fixed rows. */
+@media(min-width:901px){
+  .hero-redesign .collection{height:100svh;min-height:0;max-height:100svh;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;row-gap:clamp(6px,1svh,12px);padding:calc(66px + clamp(8px,1.4svh,16px)) 6.5% clamp(8px,1.2svh,12px)}
+  .collection .collection-top{margin:0;line-height:1.4}
+  .collection .collection-title{min-height:0}
+  .hero-redesign:not([data-stage='0']) .collection-title h2{font-size:clamp(52px,4.4vw,76px);line-height:1}
+  .collection .collection-title>p{font-size:21px;line-height:1.2;margin-right:4%}
+  .collection .collection-layout{min-height:0;margin:0;align-self:stretch}
+  .collection .collection-product{min-height:0;height:100%;max-height:none;align-self:stretch}
+  .hero-redesign:not([data-stage='0']) .collection .collection-bottle{height:min(52.2svh,504px);max-height:calc(100% - 34px);margin:0}
+  .collection .bottle-caption{bottom:4px}
+  .collection .fragrance-option{min-height:0;height:clamp(76px,10.8svh,100px);padding:8px 10px 8px 0}
+  .collection .fragrance-option .mini-bottle{height:clamp(58px,7.8svh,76px)}
+  .collection .fragrance-option>span:not(.option-number):not(.option-arrow){font-size:clamp(29px,2.4vw,34px)}
+  .collection .fragrance-option small{margin-top:6px}
+  .collection .product-details h3{font-size:clamp(60px,5.1vw,80px);line-height:.95;margin:6px 0}
+  .collection .product-mood{font-size:24px;line-height:1.2}
+  .collection .product-description{line-height:1.65;max-width:38ch;margin:10px 0 12px}
+  .collection .note-pyramid{margin:0 0 12px}
+  .collection .note-pyramid>div{padding:7px 0}
+  .collection .note-pyramid dd{line-height:1.5}
+  .collection .price-line{justify-content:flex-start;align-items:center;gap:14px;margin:0 0 12px}
+  .collection .price-line>span:last-child{text-align:left}
+  .collection .inquiry-button{min-height:44px;padding:12px 16px}
+  .collection .demo-note{font-size:9.5px;line-height:1.4;margin-top:8px;margin-bottom:0}
+  .collection .collection-bottom{min-height:0;margin:0;padding:6px 0;line-height:1.4}
+  .collection .collection-next{min-height:26px;font-size:11px;gap:22px}
+}
+@media(min-width:901px) and (max-height:700px){
+  .hero-redesign .collection{padding-top:74px;padding-bottom:8px;row-gap:6px}
+  .hero-redesign:not([data-stage='0']) .collection-title h2{font-size:46px}
+  .collection .collection-title>p{font-size:19px}
+  .collection .product-details>.eyebrow{font-size:9px;line-height:1.5}
+  .collection .product-details h3{font-size:60px;margin:4px 0 5px}
+  .collection .product-mood{font-size:22px}
+  .collection .product-description{font-size:12.5px;line-height:1.55;max-width:none;margin:8px 0 10px}
+  .collection .note-pyramid{margin-bottom:10px}.collection .note-pyramid>div{padding:5px 0}
+  .collection .note-pyramid dd{font-size:12.5px;line-height:1.45}
+  .collection .price-line{margin-bottom:10px}.collection .price-line>span:first-child{font-size:40px}
+  .collection .fragrance-option{height:70px}.collection .fragrance-option .mini-bottle{height:52px}
+  .collection .fragrance-option>span:not(.option-number):not(.option-arrow){font-size:29px}
+  .collection .demo-note{font-size:9px;margin-top:6px}
+  .collection .collection-bottom{padding:4px 0}
+}
+@media(min-width:901px) and (max-height:620px){
+  .hero-redesign .collection{padding-top:72px;padding-bottom:6px}
+  .hero-redesign:not([data-stage='0']) .collection-title h2{font-size:40px}
+  .collection .collection-title>p{font-size:17px}
+  .collection .product-details h3{font-size:52px}
+  .collection .product-mood{font-size:20px}
+  .collection .product-description{font-size:12px;line-height:1.45;margin:6px 0 8px}
+  .collection .note-pyramid{margin-bottom:8px}.collection .note-pyramid>div{padding:4px 0}
+  .collection .note-pyramid dd{font-size:12px}
+  .collection .price-line{margin-bottom:8px}.collection .price-line>span:first-child{font-size:38px}
+  .collection .demo-note{line-height:1.3;margin-top:5px}
+  .collection .collection-bottom{padding:3px 0}
+}

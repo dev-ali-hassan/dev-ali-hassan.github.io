@@ -1,0 +1,58 @@
+/* Iris only: a botanical specimen suspended in pearl light, not a photo card.
+   Existing rose/sandalwood layouts and the global navigation remain untouched. */
+.hero-redesign .note-iris{
+  inset:27% 8% calc(var(--hero-bar) + 6%);width:auto;height:auto;
+  display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  align-items:center;gap:clamp(30px,5vw,100px);isolation:isolate;
+}
+.hero-redesign .note-iris .botanical-label:before{
+  content:'';position:absolute;inset:-30% -18% -25% -25%;z-index:-1;
+  background:radial-gradient(ellipse at 40% 50%,#F7F3EEF0 10%,#F7F3EEA3 50%,transparent 74%);
+  pointer-events:none;
+}
+.hero-redesign .note-iris .botanical-label{position:relative;inset:auto;width:100%;max-width:480px;text-align:left;margin:0;isolation:isolate}
+.hero-redesign .note-iris .note-number{display:block;color:#655047;font-weight:500;font-size:10px;letter-spacing:.2em;line-height:1.8}
+.hero-redesign .note-iris .botanical-label h3{font-size:clamp(88px,8vw,146px);line-height:.9;margin:20px 0 24px;letter-spacing:-.035em}
+.hero-redesign .note-iris .botanical-label p{font-size:clamp(26px,2.15vw,39px);line-height:1.2;margin:0;color:#4E403C}
+.hero-redesign .note-iris .note-detail{max-width:34ch;font-size:clamp(12px,.85vw,15px);line-height:1.8;margin-top:18px;color:#5B4A41}
+.iris-note-labels{display:flex;flex-wrap:wrap;gap:12px 22px;list-style:none;padding:0;margin:30px 0 0}
+.iris-note-labels li{font-size:10px;font-weight:500;letter-spacing:.09em;line-height:1.8;color:#655047;display:flex;align-items:center;gap:9px}
+.iris-note-labels li:before{content:'';width:3px;height:3px;flex:none;border-radius:50%;background:#B89469}
+.hero-redesign .note-iris .iris-visual{
+  position:relative;inset:auto;width:min(100%,460px,49svh);height:auto;aspect-ratio:1;
+  justify-self:center;transform-origin:center;mix-blend-mode:normal;
+}
+.iris-mist{position:absolute;inset:-15%;background:radial-gradient(ellipse closest-side at 47% 42%,#FFF9F2C7 8%,#E8D6D399 33%,#F7F3EE40 60%,transparent 100%);pointer-events:none}
+.iris-mist:after{content:'';position:absolute;inset:12% -5% -8%;background:radial-gradient(ellipse closest-side,#F7F3EE99,transparent 100%);transform:rotate(-18deg)}
+.iris-bloom{position:absolute;inset:5%;mask-image:radial-gradient(ellipse at 50% 43%,#000 38%,#000C 58%,transparent 78%);-webkit-mask-image:radial-gradient(ellipse at 50% 43%,#000 38%,#000C 58%,transparent 78%)}
+.ingredient-photo-iris .ingredient-photograph{width:100%;height:100%;object-fit:contain;mask-image:none;filter:saturate(.83) contrast(.96)}
+.iris-visual .ingredient-photo-surface{position:relative}
+@media(max-width:900px) and (min-width:601px){
+  .hero-redesign .note-iris{inset-inline:8%;gap:25px}
+  .hero-redesign .note-iris .botanical-label h3{font-size:94px}
+  .hero-redesign .note-iris .botanical-label p{font-size:27px}
+  .iris-note-labels{gap:10px 14px}
+}
+@media(max-width:600px){
+  .hero-redesign .note-iris{inset:26% 8% calc(var(--hero-bar) + 24px);grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto;gap:12px;align-items:center}
+  .hero-redesign .note-iris .botanical-label{grid-row:2;max-width:none;text-align:left}
+  .hero-redesign .note-iris .iris-visual{grid-row:1;width:min(65vw,29svh);max-height:100%}
+  .hero-redesign .note-iris .note-number{font-size:9px}
+  .hero-redesign .note-iris .botanical-label h3{font-size:64px;margin:11px 0 12px}
+  .hero-redesign .note-iris .botanical-label p{font-size:26px}
+  .hero-redesign .note-iris .note-detail{font-size:11px;margin-top:10px;max-width:none}
+  .iris-note-labels{margin-top:18px;gap:12px 20px}
+  .iris-note-labels li{font-size:9px;letter-spacing:.06em}
+}
+@media(max-height:720px) and (max-width:600px){
+  .hero-redesign .note-iris{inset-block-start:28%;gap:4px}
+  .hero-redesign .note-iris .iris-visual{width:min(49vw,23svh)}
+  .hero-redesign .note-iris .botanical-label h3{font-size:48px;margin:6px 0 8px}
+  .hero-redesign .note-iris .botanical-label p{font-size:23px}
+  .iris-note-labels{margin-top:12px}
+}
+/* Reading mode stays in document flow; no entrance is required to read it. */
+.hero-redesign.reduced-motion .note-iris{position:relative;inset:auto;display:grid;height:auto;min-height:430px;margin:30px 0 60px;gap:30px}
+.hero-redesign.reduced-motion .note-iris .botanical-label,.hero-redesign.reduced-motion .note-iris .iris-visual{position:relative;inset:auto;opacity:1!important;visibility:visible!important;transform:none!important;margin:0}
+.reduced-motion .iris-copy-reveal,.reduced-motion .iris-bloom,.reduced-motion .iris-mist,.reduced-motion .iris-note-labels li{opacity:1!important;visibility:visible!important;transform:none!important}
+@media(max-width:600px){.hero-redesign.reduced-motion .note-iris{min-height:0}.hero-redesign.reduced-motion .note-iris .iris-visual{width:240px;height:240px}.hero-redesign.reduced-motion .note-iris .botanical-label h3{font-size:64px}}

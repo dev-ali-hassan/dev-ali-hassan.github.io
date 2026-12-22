@@ -1,0 +1,9 @@
+{
+  "name": "eloire-maison-de-parfum",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite --host 127.0.0.1", "build": "tsc -b && vite build", "preview": "vite preview --host 127.0.0.1", "assets": "node scripts/prepare-assets.mjs && node scripts/prepare-correction-assets.mjs", "test": "node --experimental-strip-types --test scripts/cinematic-state.test.ts scripts/owned-animation.test.ts scripts/cursor-geometry.test.ts scripts/petal-motion.test.ts scripts/fragrance-aura.test.ts scripts/garden-geometry.test.ts" },
+  "dependencies": { "react": "^19.1.0", "react-dom": "^19.1.0", "gsap": "^3.13.0", "@fontsource/cormorant-garamond": "^5.2.5", "@fontsource/manrope": "^5.2.6" },
+  "devDependencies": { "@types/react": "^19.1.0", "@types/react-dom": "^19.1.0", "@vitejs/plugin-react": "^4.5.0", "typescript": "~5.8.3", "vite": "^6.3.5", "sharp": "^0.34.1" }
+}
